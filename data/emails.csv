@@ -1,0 +1,31 @@
+email_text,label
+"URGENT: Your account will be suspended. Verify your password immediately at http://secure-login.example.com",Phishing
+"Send your password and one-time code to restore access immediately",Phishing
+"Your mailbox is full. Click this link now to avoid losing messages: http://mailbox-check.example.net",Phishing
+"Your student account expires today. Confirm your password at http://university-login.example.com",Phishing
+"Claim your free gift card now. Enter your personal details to continue",Phishing
+"Your bank account will be blocked. Verify your PIN and password immediately",Phishing
+"Security alert: reply with your OTP to stop an unauthorized transfer",Phishing
+"Your package is on hold. Pay a release fee at http://delivery-fee.example.com",Phishing
+"CEO request: urgently buy gift cards and send me the codes. Keep this confidential",Phishing
+"Your tax refund is ready. Enter your national ID and bank details to receive it",Phishing
+"Your payroll account needs verification. Open http://payroll-secure.example.net and enter credentials",Phishing
+"Download this security update from http://update-now.example.com to prevent suspension",Phishing
+"Your cloud storage will be deleted unless you verify your login at http://cloud-verify.example.org",Phishing
+"Your account is locked. Use this unfamiliar link http://reset-access.example.net to unlock it",Phishing
+"Congratulations, you won a cash prize. Send your bank details and password",Phishing
+"Your payment failed. Update your card information now or your account will be closed",Phishing
+"Hello, the lecture notes are available on the college learning portal",Safe
+"Please confirm whether you can attend the team lunch next Wednesday",Safe
+"Your order has shipped. Track it from the order history in your account",Safe
+"The package was delivered to the reception desk this afternoon",Safe
+"Reminder: our appointment is scheduled for 10 AM on Friday",Safe
+"Your travel booking confirmation is available in the airline app",Safe
+"Please review the updated report in the shared company drive when you have time",Safe
+"Thanks for your payment. Your receipt is attached for your records",Safe
+"Your library book is due next week. You may renew it through the library website",Safe
+"The timetable and syllabus are available on the student portal",Safe
+"Please find the meeting agenda attached for our project review tomorrow",Safe
+"The maintenance team will inspect the network between 2 PM and 3 PM tomorrow",Safe
+"Your subscription renewal is complete. Thank you for being a customer",Safe
+"Thank you for registering for the workshop. We will share joining details soon",Safe
